@@ -10,6 +10,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0012-integer-to-roman](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0067-add-binary) |
@@ -104,6 +105,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0020-valid-parentheses](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0125-valid-palindrome) |
@@ -366,6 +368,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0412-fizz-buzz) |
