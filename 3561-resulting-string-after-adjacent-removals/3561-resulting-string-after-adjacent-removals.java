@@ -9,7 +9,7 @@ class Solution {
             int len = sb.length();
             if(len > 0){
                 char top = sb.charAt(len - 1);
-                int diff = Math.abs((ch - 'a') - (top - 'a'));
+                int diff = Math.abs(ch - top);
                 if(diff == 1 || diff == 25){
                     sb.deleteCharAt(len-1);
                     continue;
