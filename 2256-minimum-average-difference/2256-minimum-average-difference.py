@@ -20,5 +20,7 @@ class Solution:
                 ans = l-1
             l += 1
             r -= 1
+            if avg == 0:
+                break
         return ans
 
