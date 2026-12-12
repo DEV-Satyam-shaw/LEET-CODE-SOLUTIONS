@@ -11,6 +11,6 @@ class Solution {
                 second = y;
             }
         }
-        return first*second*100000;
+        return first*second*100000L;
     }
 }
