@@ -39,6 +39,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0507-perfect-number](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0556-next-greater-element-iii) |
+| [0598-range-addition-ii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/1025-divisor-game) |
@@ -205,6 +206,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0496-next-greater-element-i](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0561-array-partition) |
+| [0598-range-addition-ii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0717-1-bit-and-2-bit-characters) |
