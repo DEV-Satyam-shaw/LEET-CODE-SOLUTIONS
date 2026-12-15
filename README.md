@@ -13,6 +13,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0043-multiply-strings](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0069-sqrtx) |
@@ -441,6 +442,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 | [0042-trapping-rain-water](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -680,6 +682,7 @@ Hi, these are all the topics on which i solved problems in leetcode.
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
