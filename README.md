@@ -707,4 +707,8 @@ Hi, these are all the topics on which i solved problems in leetcode.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/1201-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/DEV-Satyam-shaw/LEET-CODE-SOLUTIONS/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
